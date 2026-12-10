@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light dark" />
-  <title>개인정보처리방침 · Privacy Policy — 마마고 (Mamago)</title>
+  <title>Privacy Policy · 개인정보처리방침 — Offgo (오프고)</title>
   <style>
     :root {
       --bg: #f6f7f9;
@@ -45,8 +45,8 @@
 
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
-        "Pretendard", "Noto Sans KR", "Segoe UI", Roboto, Helvetica, Arial,
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", Helvetica, Arial,
         sans-serif;
       background-color: var(--bg);
       color: var(--text);
@@ -267,7 +267,7 @@
         <div class="brand">
           <div class="brand-badge" aria-hidden="true">⇄</div>
           <div>
-            <div class="brand-title">마마고 · Mamago</div>
+            <div class="brand-title">Offgo · 오프고</div>
             <div class="brand-sub">100% On-Device Privacy Policy</div>
           </div>
         </div>
@@ -275,140 +275,45 @@
           <button
             type="button"
             class="lang-btn"
-            id="btn-ko"
+            id="btn-en"
             aria-pressed="true"
-            onclick="setLang('ko')"
-          >한국어</button>
+            onclick="setLang('en')"
+          >English</button>
           <button
             type="button"
             class="lang-btn"
-            id="btn-en"
+            id="btn-ko"
             aria-pressed="false"
-            onclick="setLang('en')"
-          >English</button>
+            onclick="setLang('ko')"
+          >한국어</button>
         </nav>
       </div>
 
-      <div id="header-ko" class="lang-section">
-        <h1>개인정보처리방침</h1>
-        <div class="meta">
-          <span>앱 이름: <strong>마마고 (Mamago)</strong></span>
-          <span>시행일: <strong>2026년 12월 9일</strong></span>
-        </div>
-        <div class="pill">번역 원문 · 사진 · 음성 100% 기기 내 로컬 처리</div>
-      </div>
-
-      <div id="header-en" class="lang-section" hidden>
+      <div id="header-en" class="lang-section">
         <h1>Privacy Policy</h1>
         <div class="meta">
-          <span>App Name: <strong>Mamago (마마고)</strong></span>
+          <span>App Name: <strong>Offgo (오프고)</strong></span>
           <span>Effective Date: <strong>December 9, 2026</strong></span>
         </div>
         <div class="pill">100% On-Device Processing for Text, Photos &amp; Speech</div>
       </div>
+
+      <div id="header-ko" class="lang-section" hidden>
+        <h1>개인정보처리방침</h1>
+        <div class="meta">
+          <span>앱 이름: <strong>Offgo (오프고)</strong></span>
+          <span>시행일: <strong>2026년 12월 9일</strong></span>
+        </div>
+        <div class="pill">번역 원문 · 사진 · 음성 100% 기기 내 로컬 처리</div>
+      </div>
     </header>
 
-    <!-- KOREAN VERSION -->
-    <main id="content-ko" class="lang-section">
-      <section class="card">
-        <h2>1. 온디바이스 처리 원칙 (개발자가 수집하지 않는 정보)</h2>
-        <p>
-          <strong>마마고 (Mamago)</strong>는 사용자의 개인정보 보호를 최우선으로 설계된 온디바이스 오프라인 번역 앱입니다.
-          앱은 별도의 회원가입이나 로그인을 요구하지 않으며, 개발자가 운영하는 자체 번역 서버를 사용하지 않습니다.
-        </p>
-        <ul>
-          <li><strong>번역 텍스트:</strong> 입력한 원문 및 번역 결과는 100% 사용자 기기 내부에서만 처리됩니다.</li>
-          <li><strong>사진 번역(OCR) 이미지:</strong> 카메라로 촬영하거나 앨범에서 선택한 사진 및 추출된 문자는 기기 내 OCR 엔진으로만 처리되며 외부 서버로 업로드되지 않습니다.</li>
-          <li><strong>음성 입력(STT):</strong> 마이크를 통해 입력된 음성은 기기의 음성 인식 기능을 통해 텍스트로 변환되며 개발자 서버로 전송·저장되지 않습니다.</li>
-          <li><strong>최근 번역 기록 및 앱 설정:</strong> 최근 번역 기록(최대 30건), 선택 언어, 테마 설정, 다운로드된 모델 정보는 사용자 기기의 로컬 저장소에만 보관됩니다.</li>
-        </ul>
-        <div class="highlight-box">
-          개발자는 사용자의 번역 내용, 사진, 음성 데이터, 최근 번역 기록을 어떠한 형태로도 수집, 열람, 저장하거나 제3자에게 판매·제공하지 않습니다.
-        </div>
-      </section>
-
-      <section class="card">
-        <h2>2. 앱 권한 및 사용 목적</h2>
-        <p>앱의 핵심 기능을 제공하기 위해 필요한 시점에만 아래 기기 권한을 요청합니다.</p>
-        <ul>
-          <li><strong>카메라 및 사진 보관함(앨범):</strong> 메뉴판·표지판 등 사진 속 텍스트를 오프라인 OCR로 인식하여 번역하기 위해 사용합니다.</li>
-          <li><strong>마이크(음성 녹음) 및 음성 인식:</strong> 음성을 텍스트로 변환하여 번역기에 입력(STT)하기 위해 사용합니다.</li>
-          <li><strong>인터넷 및 네트워크 상태 확인:</strong> 사용자가 요청한 오프라인 언어 팩 및 AI 번역 모델 다운로드(대용량 모델의 Wi-Fi 권장 안내 포함), 무료 버전 배너 광고 표시, Pro 인앱 결제 검증 및 구매 복원을 위해 사용합니다.</li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <h2>3. 제3자 서비스, 광고 및 모델 다운로드</h2>
-        <p>
-          오프라인 번역 핵심 기능 외에, 무료 버전 운영·인앱 결제·오프라인 모델 설치를 위해 아래 신뢰할 수 있는 제3자 서비스와 연동됩니다.
-        </p>
-
-        <h3>① Google AdMob (무료 버전 배너 광고)</h3>
-        <p>
-          무료 버전에서는 홈 화면 하단에 적응형 배너 광고를 표시하기 위해 <strong>Google AdMob</strong> SDK를 사용합니다.
-          온라인 상태의 무료 사용자에게 광고를 제공·측정하고 부정 클릭을 방지하기 위해 Google은 광고 ID(AAID/IDFA), 대략적인 기기 정보,
-          광고 노출 및 상호작용 데이터를 처리할 수 있습니다.
-        </p>
-        <ul>
-          <li>오프라인 상태에서는 광고 요청을 보내지 않으며 배너 영역을 숨깁니다.</li>
-          <li><strong>마마고 Pro 평생 소장 업그레이드</strong>를 완료하면 모든 광고와 관련 광고 요청이 앱에서 완전히 제거됩니다.</li>
-          <li>자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a> 및 <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 광고 정책</a>을 참고해 주세요.</li>
-        </ul>
-
-        <h3>② Google Play 결제 / Apple App Store (Pro 인앱 결제)</h3>
-        <p>
-          마마고 Pro(1회성 비소모성 단건 결제) 및 이전 구매 복원은 Google Play 결제 시스템 또는 Apple App Store를 통해 안전하게 처리됩니다.
-          신용카드 번호, 결제 수단 등 민감한 결제 정보는 각 앱 스토어에서만 처리되며 개발자는 이를 수집하거나 접근하지 않습니다.
-        </p>
-
-        <h3>③ 오프라인 언어 팩 및 AI 모델 다운로드</h3>
-        <p>
-          사용자가 모델 관리 화면에서 직접 다운로드를 요청한 경우, 빠른 번역용 언어 팩은 <strong>Google ML Kit</strong>에서,
-          오픈소스 온디바이스 AI 번역 모델 파일(<code>.litertlm</code>)은 <strong>Hugging Face (litert-community)</strong>에서
-          사용자 기기로 직접 내려받습니다. 모델 파일 다운로드 완료 후 번역 추론은 인터넷 없이 100% 기기 내에서 수행됩니다.
-        </p>
-      </section>
-
-      <section class="card">
-        <h2>4. 데이터 보관 및 삭제 방법</h2>
-        <p>
-          사용자의 번역 기록 및 설정은 개발자 서버가 아닌 <strong>사용자 기기 내부에만 저장</strong>되므로, 사용자가 언제든 직접 즉시 삭제할 수 있습니다.
-        </p>
-        <ul>
-          <li><strong>최근 번역 기록 삭제:</strong> 앱 상단의 최근 기록(시계 아이콘)에서 개별 항목을 삭제하거나 <code>전체 삭제</code> 버튼으로 모든 기록을 즉시 지울 수 있습니다.</li>
-          <li><strong>오프라인 모델 삭제:</strong> 모델 관리 시트에서 다운로드한 언어 팩 또는 AI 모델 파일을 언제든 삭제할 수 있습니다.</li>
-          <li><strong>전체 로컬 데이터 완전 삭제:</strong> 기기에서 앱을 삭제(제거)하면 앱이 저장한 모든 로컬 데이터와 모델 파일이 즉시 영구 삭제됩니다.</li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <h2>5. 아동의 개인정보 보호</h2>
-        <p>
-          본 앱은 만 14세 미만(또는 거주 국가 기준 법정 아동 연령 미만) 아동의 개인정보를 의도적으로 수집하지 않습니다.
-          아동의 개인정보가 제3자 서비스 등을 통해 부적절하게 처리되었다고 판단되는 경우 아래 문의처로 연락해 주시면 신속히 확인하고 조치하겠습니다.
-        </p>
-      </section>
-
-      <section class="card">
-        <h2>6. 개인정보처리방침 변경 및 문의처</h2>
-        <p>
-          본 개인정보처리방침은 법령 변경이나 앱 기능 업데이트에 따라 개정될 수 있으며, 변경 시 본 페이지 상단의 시행일을 갱신하여 안내합니다.
-          개인정보 보호와 관련한 문의, 의견 또는 삭제 요청은 아래 이메일로 연락해 주세요.
-        </p>
-        <ul>
-          <li><strong>앱 이름:</strong> 마마고 (Mamago)</li>
-          <li><strong>개발자 문의 이메일:</strong> <a href="mailto:labblackowl@gmail.com">labblackowl@gmail.com</a></li>
-          <li><strong>시행일:</strong> 2026년 12월 9일</li>
-        </ul>
-      </section>
-    </main>
-
-    <!-- ENGLISH VERSION -->
-    <main id="content-en" class="lang-section" hidden>
+    <!-- ENGLISH VERSION (DEFAULT) -->
+    <main id="content-en" class="lang-section">
       <section class="card">
         <h2>1. On-Device Processing (Data We Do Not Collect)</h2>
         <p>
-          <strong>Mamago (마마고)</strong> is designed with privacy first. The app requires no account registration or login,
+          <strong>Offgo (오프고)</strong> is designed with privacy first. The app requires no account registration or login,
           and does not transmit your translations to any developer-operated server.
         </p>
         <ul>
@@ -436,7 +341,7 @@
         <h2>3. Third-Party Services, Advertising &amp; Model Downloads</h2>
         <p>
           While core translation runs locally on your device, the app integrates the following trusted third-party services for the free tier,
-          optional Pro upgrade, and on-demand model downloads:
+          optional Offgo Pro upgrade, and on-demand model downloads:
         </p>
 
         <h3>(1) Google AdMob (Free Tier Banner Ads)</h3>
@@ -447,13 +352,13 @@
         </p>
         <ul>
           <li>When your device is offline, no ad requests are made and the banner area is completely hidden.</li>
-          <li>Upgrading to <strong>Mamago Pro (One-Time Lifetime Unlock)</strong> permanently removes all ads and ad requests from the app.</li>
+          <li>Upgrading to <strong>Offgo Pro (One-Time Lifetime Unlock)</strong> permanently removes all ads and ad requests from the app.</li>
           <li>Please review the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies</a> for details.</li>
         </ul>
 
         <h3>(2) Google Play Billing / Apple App Store (In-App Purchases)</h3>
         <p>
-          One-time Pro lifetime purchases and purchase restoration are processed securely by Google Play Billing or the Apple App Store.
+          One-time Offgo Pro lifetime purchases and purchase restoration are processed securely by Google Play Billing or the Apple App Store.
           Payment card and billing credentials are handled exclusively by the store platform and are never accessible to the developer.
         </p>
 
@@ -492,15 +397,110 @@
           If you have any questions or privacy requests, please contact us:
         </p>
         <ul>
-          <li><strong>App Name:</strong> Mamago (마마고)</li>
+          <li><strong>App Name:</strong> Offgo (오프고)</li>
           <li><strong>Contact Email:</strong> <a href="mailto:labblackowl@gmail.com">labblackowl@gmail.com</a></li>
           <li><strong>Effective Date:</strong> December 9, 2026</li>
         </ul>
       </section>
     </main>
 
+    <!-- KOREAN VERSION -->
+    <main id="content-ko" class="lang-section" hidden>
+      <section class="card">
+        <h2>1. 온디바이스 처리 원칙 (개발자가 수집하지 않는 정보)</h2>
+        <p>
+          <strong>Offgo (오프고)</strong>는 사용자의 개인정보 보호를 최우선으로 설계된 온디바이스 오프라인 번역 앱입니다.
+          앱은 별도의 회원가입이나 로그인을 요구하지 않으며, 개발자가 운영하는 자체 번역 서버를 사용하지 않습니다.
+        </p>
+        <ul>
+          <li><strong>번역 텍스트:</strong> 입력한 원문 및 번역 결과는 100% 사용자 기기 내부에서만 처리됩니다.</li>
+          <li><strong>사진 번역(OCR) 이미지:</strong> 카메라로 촬영하거나 앨범에서 선택한 사진 및 추출된 문자는 기기 내 OCR 엔진으로만 처리되며 외부 서버로 업로드되지 않습니다.</li>
+          <li><strong>음성 입력(STT):</strong> 마이크를 통해 입력된 음성은 기기의 음성 인식 기능을 통해 텍스트로 변환되며 개발자 서버로 전송·저장되지 않습니다.</li>
+          <li><strong>최근 번역 기록 및 앱 설정:</strong> 최근 번역 기록(최대 30건), 선택 언어, 테마 설정, 다운로드된 모델 정보는 사용자 기기의 로컬 저장소에만 보관됩니다.</li>
+        </ul>
+        <div class="highlight-box">
+          개발자는 사용자의 번역 내용, 사진, 음성 데이터, 최근 번역 기록을 어떠한 형태로도 수집, 열람, 저장하거나 제3자에게 판매·제공하지 않습니다.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. 앱 권한 및 사용 목적</h2>
+        <p>앱의 핵심 기능을 제공하기 위해 필요한 시점에만 아래 기기 권한을 요청합니다.</p>
+        <ul>
+          <li><strong>카메라 및 사진 보관함(앨범):</strong> 메뉴판·표지판 등 사진 속 텍스트를 오프라인 OCR로 인식하여 번역하기 위해 사용합니다.</li>
+          <li><strong>마이크(음성 녹음) 및 음성 인식:</strong> 음성을 텍스트로 변환하여 번역기에 입력(STT)하기 위해 사용합니다.</li>
+          <li><strong>인터넷 및 네트워크 상태 확인:</strong> 사용자가 요청한 오프라인 언어 팩 및 AI 번역 모델 다운로드(대용량 모델의 Wi-Fi 권장 안내 포함), 무료 버전 배너 광고 표시, Pro 인앱 결제 검증 및 구매 복원을 위해 사용합니다.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. 제3자 서비스, 광고 및 모델 다운로드</h2>
+        <p>
+          오프라인 번역 핵심 기능 외에, 무료 버전 운영·인앱 결제·오프라인 모델 설치를 위해 아래 신뢰할 수 있는 제3자 서비스와 연동됩니다.
+        </p>
+
+        <h3>① Google AdMob (무료 버전 배너 광고)</h3>
+        <p>
+          무료 버전에서는 홈 화면 하단에 적응형 배너 광고를 표시하기 위해 <strong>Google AdMob</strong> SDK를 사용합니다.
+          온라인 상태의 무료 사용자에게 광고를 제공·측정하고 부정 클릭을 방지하기 위해 Google은 광고 ID(AAID/IDFA), 대략적인 기기 정보,
+          광고 노출 및 상호작용 데이터를 처리할 수 있습니다.
+        </p>
+        <ul>
+          <li>오프라인 상태에서는 광고 요청을 보내지 않으며 배너 영역을 숨깁니다.</li>
+          <li><strong>오프고 Pro (Offgo Pro) 평생 소장 업그레이드</strong>를 완료하면 모든 광고와 관련 광고 요청이 앱에서 완전히 제거됩니다.</li>
+          <li>자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a> 및 <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 광고 정책</a>을 참고해 주세요.</li>
+        </ul>
+
+        <h3>② Google Play 결제 / Apple App Store (Pro 인앱 결제)</h3>
+        <p>
+          오프고 Pro(1회성 비소모성 단건 결제) 및 이전 구매 복원은 Google Play 결제 시스템 또는 Apple App Store를 통해 안전하게 처리됩니다.
+          신용카드 번호, 결제 수단 등 민감한 결제 정보는 각 앱 스토어에서만 처리되며 개발자는 이를 수집하거나 접근하지 않습니다.
+        </p>
+
+        <h3>③ 오프라인 언어 팩 및 AI 모델 다운로드</h3>
+        <p>
+          사용자가 모델 관리 화면에서 직접 다운로드를 요청한 경우, 빠른 번역용 언어 팩은 <strong>Google ML Kit</strong>에서,
+          오픈소스 온디바이스 AI 번역 모델 파일(<code>.litertlm</code>)은 <strong>Hugging Face (litert-community)</strong>에서
+          사용자 기기로 직접 내려받습니다. 모델 파일 다운로드 완료 후 번역 추론은 인터넷 없이 100% 기기 내에서 수행됩니다.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. 데이터 보관 및 삭제 방법</h2>
+        <p>
+          사용자의 번역 기록 및 설정은 개발자 서버가 아닌 <strong>사용자 기기 내부에만 저장</strong>되므로, 사용자가 언제든 직접 즉시 삭제할 수 있습니다.
+        </p>
+        <ul>
+          <li><strong>최근 번역 기록 삭제:</strong> 앱 상단의 최근 기록(시계 아이콘)에서 개별 항목을 삭제하거나 <code>전체 삭제</code> 버튼으로 모든 기록을 즉시 지울 수 있습니다.</li>
+          <li><strong>오프라인 모델 삭제:</strong> 모델 관리 시트에서 다운로드한 언어 팩 또는 AI 모델 파일을 언제든 삭제할 수 있습니다.</li>
+          <li><strong>전체 로컬 데이터 완전 삭제:</strong> 기기에서 앱을 삭제(제거)하면 앱이 저장한 모든 로컬 데이터와 모델 파일이 즉시 영구 삭제됩니다.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. 아동의 개인정보 보호</h2>
+        <p>
+          본 앱은 만 14세 미만(또는 거주 국가 기준 법정 아동 연령 미만) 아동의 개인정보를 의도적으로 수집하지 않습니다.
+          아동의 개인정보가 제3자 서비스 등을 통해 부적절하게 처리되었다고 판단되는 경우 아래 문의처로 연락해 주시면 신속히 확인하고 조치하겠습니다.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. 개인정보처리방침 변경 및 문의처</h2>
+        <p>
+          본 개인정보처리방침은 법령 변경이나 앱 기능 업데이트에 따라 개정될 수 있으며, 변경 시 본 페이지 상단의 시행일을 갱신하여 안내합니다.
+          개인정보 보호와 관련한 문의, 의견 또는 삭제 요청은 아래 이메일로 연락해 주세요.
+        </p>
+        <ul>
+          <li><strong>앱 이름:</strong> Offgo (오프고)</li>
+          <li><strong>개발자 문의 이메일:</strong> <a href="mailto:labblackowl@gmail.com">labblackowl@gmail.com</a></li>
+          <li><strong>시행일:</strong> 2026년 12월 9일</li>
+        </ul>
+      </section>
+    </main>
+
     <footer>
-      &copy; 2026 마마고 (Mamago) · <a href="mailto:labblackowl@gmail.com">labblackowl@gmail.com</a>
+      &copy; 2026 Offgo (오프고) · <a href="mailto:labblackowl@gmail.com">labblackowl@gmail.com</a>
     </footer>
   </div>
 
@@ -508,12 +508,12 @@
     function setLang(lang) {
       var isKo = lang === 'ko';
       document.documentElement.lang = isKo ? 'ko' : 'en';
-      document.getElementById('header-ko').hidden = !isKo;
-      document.getElementById('content-ko').hidden = !isKo;
       document.getElementById('header-en').hidden = isKo;
       document.getElementById('content-en').hidden = isKo;
-      document.getElementById('btn-ko').setAttribute('aria-pressed', String(isKo));
+      document.getElementById('header-ko').hidden = !isKo;
+      document.getElementById('content-ko').hidden = !isKo;
       document.getElementById('btn-en').setAttribute('aria-pressed', String(!isKo));
+      document.getElementById('btn-ko').setAttribute('aria-pressed', String(isKo));
       if (window.history && window.history.replaceState) {
         window.history.replaceState(null, '', '#' + (isKo ? 'ko' : 'en'));
       }
@@ -521,11 +521,9 @@
 
     (function initLang() {
       var hash = (window.location.hash || '').replace('#', '').toLowerCase();
-      if (hash === 'en') {
-        setLang('en');
-      } else if (hash === 'ko') {
+      if (hash === 'ko') {
         setLang('ko');
-      } else if (navigator.language && !navigator.language.toLowerCase().startsWith('ko')) {
+      } else {
         setLang('en');
       }
     })();
